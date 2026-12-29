@@ -49,35 +49,17 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 - Experimenting with centralized multi-cluster Kubernetes observability.
 - Strengthening Linux, networking, and automation fundamentals.
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudoprasad&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudoprasad&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sudoprasad&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sudoprasad/sudoprasad/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
 
 ## 🤝 Connect With Me
 
-\<p align="left">
+<p align="left">
 &#x20; \<a href="[https://github.com/sudoprasad](https://github.com/sudoprasad)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
 &#x20; \</a>
 &#x20; \<a href="[https://www.linkedin.com/in/prasadpatilbgm/](https://www.linkedin.com/in/prasadpatilbgm/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
 &#x20; \</a>
-\</p>
+</p>
 
 ---
 

@@ -98,15 +98,11 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 &#x20; \<a href="[https://github.com/sudoprasad](https://github.com/sudoprasad)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
 &#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">
+&#x20; \<a href="[https://www.linkedin.com/in/prasadpatilbgm/](https://www.linkedin.com/in/prasadpatilbgm/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
 &#x20; \</a>
 \</p>
 
 ---
 
-### 💡 My Philosophy
-
 **Keep Learning. Keep Building. Keep Automating.** 🚀
-
-*Always curious. Always exploring. Always building.*

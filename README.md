@@ -53,14 +53,16 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 ## 🤝 Connect With Me
 
 <p align="left">
-&#x20; \<a href="[https://github.com/sudoprasad](https://github.com/sudoprasad)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/prasadpatilbgm/](https://www.linkedin.com/in/prasadpatilbgm/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
+  <a href="https://github.com/sudoprasad">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/prasadpatilbgm/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:prasadpatilbgm98@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 </p>
-
 ---
 
 **Keep Learning. Keep Building. Keep Automating.** 🚀

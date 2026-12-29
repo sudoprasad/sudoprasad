@@ -6,8 +6,6 @@ I'm currently pursuing my **M.E. in Cloud Computing at Manipal School of Informa
 
 I'm passionate about cloud technologies, DevOps practices, infrastructure automation, and building scalable systems. I enjoy learning by doing, experimenting with new technologies, and turning theoretical concepts into practical implementations.
 
----
-
 ## 🚀 Areas of Interest
 
 - ☁️ Cloud Computing & Cloud Infrastructure
@@ -16,8 +14,6 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 - 📊 Monitoring and Observability
 - 💻 Building hands-on projects to strengthen my technical skills.
 - 🎯 Working towards a career in Cloud and DevOps Engineering.
-
----
 
 ## 🛠️ Tech Stack
 
@@ -45,8 +41,6 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
-
 ## 📌 Currently Working On
 
 - Exploring AWS cloud services and infrastructure.
@@ -54,8 +48,6 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 - Learning Kubernetes and container orchestration.
 - Experimenting with centralized multi-cluster Kubernetes observability.
 - Strengthening Linux, networking, and automation fundamentals.
-
----
 
 ## 📊 GitHub Statistics
 
@@ -75,8 +67,6 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
 <p align="center">
   <img src="https://raw.githubusercontent.com/sudoprasad/sudoprasad/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
-
----
 
 ## 🤝 Connect With Me
 

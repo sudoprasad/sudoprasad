@@ -63,6 +63,5 @@ I'm passionate about cloud technologies, DevOps practices, infrastructure automa
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 </p>
----
 
 **Keep Learning. Keep Building. Keep Automating.** 🚀
